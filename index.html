@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ayazhan — Information Systems student at KBTU. Portfolio." />
+    <title>Ayazhan | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              space: '#0a0b1e',
+              'space-deep': '#05061a',
+              neon: {
+                purple: '#b24bf3',
+                cyan: '#2ee6ff',
+                pink: '#ff5fd2',
+              },
+            },
+            fontFamily: {
+              pixel: ['"Press Start 2P"', 'monospace'],
+              retro: ['VT323', 'monospace'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="/style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body class="bg-space text-white font-retro antialiased overflow-x-hidden">
+    <!-- Decorative planets -->
+    <div class="planet-anchors" aria-hidden="true">
+      <!-- Saturn: top-right -->
+      <svg class="pixel-planet saturn" viewBox="0 0 26 16" shape-rendering="crispEdges">
+        <g fill="#b24bf3">
+          <rect x="9" y="1" width="8" height="1" />
+          <rect x="7" y="2" width="12" height="1" />
+          <rect x="6" y="3" width="14" height="1" fill="#d68cff" />
+          <rect x="5" y="4" width="16" height="5" fill="#c96bff" />
+          <rect x="5" y="9" width="16" height="1" fill="#d68cff" />
+          <rect x="6" y="10" width="14" height="1" fill="#9a2fe0" />
+          <rect x="7" y="11" width="12" height="1" fill="#7a1fb8" />
+          <rect x="9" y="12" width="8" height="1" fill="#5f1890" />
+          <rect x="8" y="4" width="2" height="2" fill="#e9c2ff" />
+        </g>
+        <g fill="#2ee6ff" opacity="0.9">
+          <rect x="2" y="5" width="1" height="3" />
+          <rect x="3" y="4" width="2" height="1" />
+          <rect x="3" y="8" width="2" height="1" />
+          <rect x="21" y="4" width="2" height="1" />
+          <rect x="23" y="5" width="1" height="3" />
+          <rect x="21" y="8" width="2" height="1" />
+        </g>
+      </svg>
+      <!-- Jupiter: bottom-left -->
+      <svg class="pixel-planet jupiter" viewBox="0 0 18 18" shape-rendering="crispEdges">
+        <g>
+          <rect x="5" y="1" width="8" height="1" fill="#f3c98b" />
+          <rect x="3" y="2" width="12" height="1" fill="#e8a75d" />
+          <rect x="2" y="3" width="14" height="2" fill="#f3c98b" />
+          <rect x="1" y="5" width="16" height="2" fill="#d97a3e" />
+          <rect x="1" y="7" width="16" height="3" fill="#f3c98b" />
+          <rect x="1" y="10" width="16" height="2" fill="#c25c2e" />
+          <rect x="2" y="12" width="14" height="2" fill="#f3c98b" />
+          <rect x="3" y="14" width="12" height="1" fill="#e8a75d" />
+          <rect x="5" y="15" width="8" height="1" fill="#d97a3e" />
+          <rect x="10" y="8" width="4" height="2" fill="#ff5fd2" />
+          <rect x="4" y="5" width="3" height="1" fill="#fff0d6" />
+        </g>
+      </svg>
+      <!-- Small moon: top-left -->
+      <svg class="pixel-planet moon" viewBox="0 0 10 10" shape-rendering="crispEdges">
+        <rect x="2" y="1" width="6" height="1" fill="#9aa3c7" />
+        <rect x="1" y="2" width="8" height="6" fill="#b8c0dd" />
+        <rect x="2" y="8" width="6" height="1" fill="#7d86ad" />
+        <rect x="3" y="3" width="2" height="2" fill="#7d86ad" />
+        <rect x="6" y="5" width="2" height="2" fill="#7d86ad" />
+      </svg>
+    </div>
+
+    <div id="starfield" aria-hidden="true"></div>
+
+    <!-- ===== Header ===== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-space/90 backdrop-blur border-b-4 border-neon-purple/40">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between px-4 sm:px-6 py-4">
+        <a href="#hero" class="font-pixel text-[10px] sm:text-xs text-neon-cyan glow-cyan">AZ</a>
+        <div class="hidden md:flex items-center gap-8 font-pixel text-[9px]">
+          <a href="#about" data-i18n="nav.about" class="nav-link">About</a>
+          <a href="#education" data-i18n="nav.education" class="nav-link">Education</a>
+          <a href="#skills" data-i18n="nav.skills" class="nav-link">Skills</a>
+          <a href="#interests" data-i18n="nav.interests" class="nav-link">Interests</a>
+          <a href="#contact" data-i18n="nav.contact" class="nav-link">Contact</a>
+        </div>
+        <div class="flex items-center gap-1 font-pixel text-[9px]" role="group" aria-label="Language">
+          <button class="lang-btn" data-lang="kz">KZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="relative z-10">
+      <!-- ===== Hero ===== -->
+      <section id="hero" class="min-h-screen flex flex-col items-center justify-center text-center px-4 pt-24">
+        <p class="font-pixel text-[9px] sm:text-[10px] text-neon-pink glow-pink mb-6 animate-blink" data-i18n="hero.hello">
+          &gt; HELLO WORLD! _
+        </p>
+        <h1 class="font-pixel text-3xl sm:text-5xl lg:text-6xl leading-relaxed text-white glow-white" data-i18n="hero.name">
+          AYAZHAN
+        </h1>
+        <p class="font-retro text-2xl sm:text-3xl text-neon-cyan mt-6 max-w-2xl leading-snug" data-i18n="hero.role">
+          Information Systems Student at KBTU
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-6 mt-12">
+          <a href="#skills" class="pixel-btn btn-cyan" data-i18n="hero.ctaSkills">VIEW SKILLS</a>
+          <a href="#contact" class="pixel-btn btn-purple" data-i18n="hero.ctaContact">CONTACT ME</a>
+        </div>
+        <a href="#about" class="mt-16 font-pixel text-[9px] text-white/60 hover:text-neon-cyan transition-colors scroll-hint">
+          <span data-i18n="hero.scroll">SCROLL DOWN</span><br /><span class="animate-bounce inline-block mt-2">&#9660;</span>
+        </a>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section id="about" class="max-w-4xl mx-auto px-4 sm:px-6 py-24">
+        <h2 class="section-title" data-i18n="about.title">ABOUT ME</h2>
+        <div class="pixel-panel mt-10 p-8 sm:p-10">
+          <p class="text-2xl sm:text-[26px] leading-relaxed text-white/90" data-i18n="about.text">
+            Hi! I'm Ayazhan, an Information Systems student at KBTU. I'm passionate about Machine Learning,
+            Game Development, and creating pixel art. I love turning ideas into code and art.
+          </p>
+          <div class="flex flex-wrap gap-4 mt-8 font-pixel text-[9px]">
+            <span class="pixel-tag tag-purple" data-i18n="about.tagML">MACHINE LEARNING</span>
+            <span class="pixel-tag tag-cyan" data-i18n="about.tagGameDev">GAME DEV</span>
+            <span class="pixel-tag tag-pink" data-i18n="about.tagPixelArt">PIXEL ART</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Education ===== -->
+      <section id="education" class="max-w-4xl mx-auto px-4 sm:px-6 py-24">
+        <h2 class="section-title" data-i18n="education.title">EDUCATION</h2>
+        <div class="grid sm:grid-cols-2 gap-8 mt-10">
+          <div class="pixel-panel p-8 hover-lift">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="font-pixel text-[10px] text-neon-cyan glow-cyan" data-i18n="edu.kbtu.name">KBTU</h3>
+              <span class="font-pixel text-[8px] text-neon-pink" data-i18n="edu.kbtu.status">2024 - NOW</span>
+            </div>
+            <p class="text-xl sm:text-2xl text-white/90 mt-6 leading-snug" data-i18n="edu.kbtu.desc">
+              Bachelor's degree in Information Systems
+            </p>
+          </div>
+          <div class="pixel-panel p-8 hover-lift">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="font-pixel text-[10px] text-neon-cyan glow-cyan" data-i18n="edu.school.name">SCHOOL #172</h3>
+              <span class="font-pixel text-[8px] text-neon-pink" data-i18n="edu.school.status">GRADUATED</span>
+            </div>
+            <p class="text-xl sm:text-2xl text-white/90 mt-6 leading-snug" data-i18n="edu.school.desc">
+              Secondary education with a focus on mathematics
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Skills ===== -->
+      <section id="skills" class="max-w-5xl mx-auto px-4 sm:px-6 py-24">
+        <h2 class="section-title" data-i18n="skills.title">SKILLS &amp; COURSES</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+          <div class="pixel-panel p-7 hover-glow-cyan">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <path d="M1 7h6v2H1zM11 7h4v2h-4zM7 1h2v6H7zM7 9h2v6H7z" fill="#2ee6ff"/>
+              </svg>
+            </div>
+            <h3 class="font-pixel text-[10px] text-white mt-5" data-i18n="skills.algo.name">ALGORITHMS</h3>
+            <p class="text-xl text-white/70 mt-3 leading-snug" data-i18n="skills.algo.desc">Data structures, problem solving and complexity</p>
+          </div>
+          <div class="pixel-panel p-7 hover-glow-purple">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <ellipse cx="8" cy="4" rx="6" ry="2" fill="#b24bf3"/>
+                <rect x="2" y="4" width="12" height="4" fill="#8b2fd0"/>
+                <ellipse cx="8" cy="8" rx="6" ry="2" fill="#b24bf3"/>
+                <rect x="2" y="8" width="12" height="4" fill="#8b2fd0"/>
+                <ellipse cx="8" cy="12" rx="6" ry="2" fill="#b24bf3"/>
+              </svg>
+            </div>
+            <h3 class="font-pixel text-[10px] text-white mt-5" data-i18n="skills.db.name">DATABASES</h3>
+            <p class="text-xl text-white/70 mt-3 leading-snug" data-i18n="skills.db.desc">SQL, data models and query design</p>
+          </div>
+          <div class="pixel-panel p-7 hover-glow-pink">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <rect x="2" y="2" width="12" height="12" fill="none" stroke="#ff5fd2" stroke-width="2"/>
+                <rect x="5" y="5" width="6" height="6" fill="#ff5fd2"/>
+              </svg>
+            </div>
+            <h3 class="font-pixel text-[10px] text-white mt-5" data-i18n="skills.oop.name">OOP</h3>
+            <p class="text-xl text-white/70 mt-3 leading-snug" data-i18n="skills.oop.desc">Classes, inheritance and clean design</p>
+          </div>
+          <div class="pixel-panel p-7 hover-glow-purple">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <circle cx="4" cy="4" r="2" fill="#2ee6ff"/>
+                <circle cx="12" cy="4" r="2" fill="#b24bf3"/>
+                <circle cx="4" cy="12" r="2" fill="#b24bf3"/>
+                <circle cx="12" cy="12" r="2" fill="#2ee6ff"/>
+                <rect x="6" y="7" width="4" height="2" fill="#ff5fd2"/>
+              </svg>
+            </div>
+            <h3 class="font-pixel text-[10px] text-white mt-5" data-i18n="skills.ml.name">MACHINE LEARNING</h3>
+            <p class="text-xl text-white/70 mt-3 leading-snug" data-i18n="skills.ml.desc">Models, training data and neural networks</p>
+          </div>
+          <div class="pixel-panel p-7 hover-glow-cyan">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <path d="M5 3L1 8l4 5V3zM11 3l4 5-4 5V3z" fill="#ff5fd2"/>
+              </svg>
+            </div>
+            <h3 class="font-pixel text-[10px] text-white mt-5" data-i18n="skills.web.name">WEB DEV</h3>
+            <p class="text-xl text-white/70 mt-3 leading-snug" data-i18n="skills.web.desc">HTML, CSS, JavaScript and responsive UI</p>
+          </div>
+          <div class="pixel-panel p-7 flex items-center justify-center hover-glow-pink">
+            <p class="font-pixel text-[9px] text-neon-cyan glow-cyan animate-blink text-center" data-i18n="skills.more">
+              &gt; MORE LOADING... _
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Interests ===== -->
+      <section id="interests" class="max-w-4xl mx-auto px-4 sm:px-6 py-24">
+        <h2 class="section-title" data-i18n="interests.title">INTERESTS</h2>
+        <div class="grid sm:grid-cols-3 gap-6 mt-10">
+          <div class="pixel-panel p-7 text-center hover-lift">
+            <div class="text-4xl mb-4" aria-hidden="true">&#127918;</div>
+            <h3 class="font-pixel text-[10px] text-neon-pink glow-pink" data-i18n="interests.game.name">GAME DEV DREAMS</h3>
+            <p class="text-xl text-white/70 mt-4 leading-snug" data-i18n="interests.game.desc">
+              I dream of making my own indie games — building worlds pixel by pixel
+            </p>
+          </div>
+          <div class="pixel-panel p-7 text-center hover-lift">
+            <div class="text-4xl mb-4" aria-hidden="true">&#128214;</div>
+            <h3 class="font-pixel text-[10px] text-neon-cyan glow-cyan" data-i18n="interests.reading.name">READING</h3>
+            <p class="text-xl text-white/70 mt-4 leading-snug" data-i18n="interests.reading.desc">
+              Fantasy and sci-fi books that fuel my imagination
+            </p>
+          </div>
+          <div class="pixel-panel p-7 text-center hover-lift">
+            <div class="text-4xl mb-4" aria-hidden="true">&#127912;</div>
+            <h3 class="font-pixel text-[10px] text-neon-purple" data-i18n="interests.drawing.name">DRAWING</h3>
+            <p class="text-xl text-white/70 mt-4 leading-snug" data-i18n="interests.drawing.desc">
+              Digital and pixel art, one tiny square at a time
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Footer / Contact ===== -->
+      <footer id="contact" class="border-t-4 border-neon-purple/40 mt-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-16 text-center">
+          <h2 class="font-pixel text-sm sm:text-base text-white glow-white" data-i18n="footer.title">LET'S CONNECT!</h2>
+          <p class="text-2xl text-white/70 mt-5" data-i18n="footer.text">
+            Feel free to reach out — I'm always up for a chat about code, games or art
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-6 mt-10">
+            <a href="https://github.com" target="_blank" rel="noopener" class="pixel-btn btn-cyan">GITHUB</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="pixel-btn btn-purple">LINKEDIN</a>
+            <a href="mailto:ayazhan@example.com" class="pixel-btn btn-pink">EMAIL</a>
+          </div>
+          <p class="font-pixel text-[8px] text-white/40 mt-14">&copy; 2026 AYAZHAN</p>
+        </div>
+      </footer>
+    </main>
+  </body>
+  <script type="module" src="/main.js"></script>
+</html>

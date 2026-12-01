@@ -1,0 +1,324 @@
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0b1e;
+  min-height: 100vh;
+}
+
+.font-retro {
+  line-height: 1.5;
+}
+
+/* ===== Starfield ===== */
+#starfield {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: #fff;
+  box-shadow: 0 0 4px 1px rgba(255, 255, 255, 0.8);
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+.star.dim {
+  width: 2px;
+  height: 2px;
+  box-shadow: 0 0 3px 0 rgba(255, 255, 255, 0.5);
+}
+
+.star.bright {
+  width: 4px;
+  height: 4px;
+  box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.9);
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+/* ===== Planets ===== */
+.planet-anchors {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pixel-planet {
+  position: absolute;
+  image-rendering: pixelated;
+  opacity: 0.85;
+  filter: drop-shadow(0 0 14px rgba(178, 75, 243, 0.35));
+  animation: planet-float 9s ease-in-out infinite;
+}
+
+.pixel-planet.saturn {
+  top: 6rem;
+  right: 4%;
+  width: 130px;
+}
+
+.pixel-planet.jupiter {
+  bottom: 8%;
+  left: 4%;
+  width: 96px;
+  animation-delay: -4s;
+  filter: drop-shadow(0 0 14px rgba(255, 95, 210, 0.3));
+}
+
+.pixel-planet.moon {
+  top: 8rem;
+  left: 5%;
+  width: 44px;
+  animation-delay: -2s;
+}
+
+@keyframes planet-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ===== Glow helpers ===== */
+.glow-cyan {
+  text-shadow: 0 0 8px rgba(46, 230, 255, 0.9), 0 0 20px rgba(46, 230, 255, 0.5);
+}
+
+.glow-pink {
+  text-shadow: 0 0 8px rgba(255, 95, 210, 0.9), 0 0 20px rgba(255, 95, 210, 0.5);
+}
+
+.glow-white {
+  text-shadow: 0 0 10px rgba(46, 230, 255, 0.6), 0 0 30px rgba(178, 75, 243, 0.5);
+}
+
+/* ===== Section title ===== */
+.section-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 14px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(46, 230, 255, 0.9), 0 0 24px rgba(46, 230, 255, 0.4);
+  letter-spacing: 1px;
+}
+
+@media (min-width: 640px) {
+  .section-title {
+    font-size: 18px;
+  }
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 4px;
+  margin: 18px auto 0;
+  background: #ff5fd2;
+  box-shadow: 0 0 10px rgba(255, 95, 210, 0.9);
+}
+
+/* ===== Pixel panels ===== */
+.pixel-panel {
+  position: relative;
+  background: rgba(13, 15, 40, 0.85);
+  border: 3px solid rgba(178, 75, 243, 0.5);
+  box-shadow:
+    0 0 0 3px #0a0b1e,
+    0 0 0 6px rgba(46, 230, 255, 0.25),
+    0 0 18px rgba(178, 75, 243, 0.25);
+  transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pixel-panel:hover {
+  border-color: rgba(46, 230, 255, 0.8);
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+}
+
+.hover-glow-cyan:hover {
+  box-shadow:
+    0 0 0 3px #0a0b1e,
+    0 0 0 6px rgba(46, 230, 255, 0.4),
+    0 0 28px rgba(46, 230, 255, 0.55);
+  transform: translateY(-4px);
+}
+
+.hover-glow-purple:hover {
+  box-shadow:
+    0 0 0 3px #0a0b1e,
+    0 0 0 6px rgba(178, 75, 243, 0.5),
+    0 0 28px rgba(178, 75, 243, 0.55);
+  transform: translateY(-4px);
+}
+
+.hover-glow-pink:hover {
+  box-shadow:
+    0 0 0 3px #0a0b1e,
+    0 0 0 6px rgba(255, 95, 210, 0.5),
+    0 0 28px rgba(255, 95, 210, 0.55);
+  transform: translateY(-4px);
+}
+
+/* ===== Pixel buttons ===== */
+.pixel-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  padding: 16px 24px;
+  color: #fff;
+  text-decoration: none;
+  background: rgba(13, 15, 40, 0.9);
+  border: 3px solid currentColor;
+  box-shadow: 4px 4px 0 rgba(5, 6, 26, 0.9);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.pixel-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 rgba(5, 6, 26, 0.9), 0 0 18px 2px currentColor;
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 rgba(5, 6, 26, 0.9);
+}
+
+.btn-cyan {
+  color: #2ee6ff;
+}
+
+.btn-purple {
+  color: #b24bf3;
+}
+
+.btn-pink {
+  color: #ff5fd2;
+}
+
+/* ===== Language buttons ===== */
+.lang-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  padding: 8px 10px;
+  color: rgba(255, 255, 255, 0.6);
+  background: transparent;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: #2ee6ff;
+  text-shadow: 0 0 8px rgba(46, 230, 255, 0.9);
+}
+
+.lang-btn.active {
+  color: #0a0b1e;
+  background: #2ee6ff;
+  border-color: #2ee6ff;
+  box-shadow: 0 0 12px rgba(46, 230, 255, 0.8);
+}
+
+/* ===== Nav links ===== */
+.nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ff5fd2;
+  text-shadow: 0 0 10px rgba(255, 95, 210, 0.9);
+}
+
+/* ===== Tags ===== */
+.pixel-tag {
+  padding: 10px 14px;
+  border: 2px solid currentColor;
+}
+
+.tag-purple {
+  color: #b24bf3;
+}
+
+.tag-cyan {
+  color: #2ee6ff;
+}
+
+.tag-pink {
+  color: #ff5fd2;
+}
+
+/* ===== Skill icons ===== */
+.skill-icon {
+  width: 40px;
+  height: 40px;
+  image-rendering: pixelated;
+}
+
+.skill-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ===== Blink ===== */
+.animate-blink {
+  animation: blink 1.2s steps(2, start) infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* ===== Scroll hint ===== */
+.scroll-hint {
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .pixel-planet,
+  .animate-blink,
+  .animate-bounce {
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
