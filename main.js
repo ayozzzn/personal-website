@@ -93,7 +93,8 @@ const translations = {
     "interests.drawing.desc": "Drawing since childhood",
     "plans.title": "FUTURE PLANS",
     "plans.text": "I want to grow in Data Science and Machine Learning. One day I would also like to make a game about the history of Kazakhstan.",
-    "privacy.text": "Privacy: only details I chose to share are published. The site stores only your language choice in your browser. Fonts and styles load from third-party services."
+    "privacy.text": "Privacy: only details I chose to share are published. The site stores only your language choice in your browser. Fonts and styles load from third-party services.",
+    "skills.next": "NEXT LEVEL: MY LEARNING GOALS"
   },
   "ru": {
     "nav.about": "Обо мне",
@@ -162,7 +163,8 @@ const translations = {
     "interests.drawing.desc": "Рисую с детства",
     "plans.title": "ПЛАНЫ",
     "plans.text": "Хочу развиваться в Data Science и машинном обучении. А ещё когда-нибудь сделать игру об истории Казахстана.",
-    "privacy.text": "Приватность: опубликовано только то, чем я решила поделиться. Сайт сохраняет в браузере только выбор языка. Шрифты и стили загружаются со сторонних сервисов."
+    "privacy.text": "Приватность: опубликовано только то, чем я решила поделиться. Сайт сохраняет в браузере только выбор языка. Шрифты и стили загружаются со сторонних сервисов.",
+    "skills.next": "СЛЕДУЮЩИЙ УРОВЕНЬ: ХОЧУ ОСВОИТЬ"
   },
   "kk": {
     "nav.about": "Мен туралы",
@@ -231,7 +233,8 @@ const translations = {
     "interests.drawing.desc": "Бала кезімнен сурет саламын",
     "plans.title": "ЖОСПАРЛАР",
     "plans.text": "Data Science және машиналық оқыту саласында дамығым келеді. Сондай-ақ болашақта Қазақстан тарихы туралы ойын жасағым келеді.",
-    "privacy.text": "Құпиялық: тек өзім бөліскім келген мәліметтер жарияланған. Сайт браузерде тек тіл таңдауын сақтайды. Қаріптер мен стильдер үшінші тарап қызметтерінен жүктеледі."
+    "privacy.text": "Құпиялық: тек өзім бөліскім келген мәліметтер жарияланған. Сайт браузерде тек тіл таңдауын сақтайды. Қаріптер мен стильдер үшінші тарап қызметтерінен жүктеледі.",
+    "skills.next": "КЕЛЕСІ ДЕҢГЕЙ: МЕҢГЕРГІМ КЕЛЕДІ"
   }
 }
 

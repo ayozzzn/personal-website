@@ -93,7 +93,6 @@
     <a href="#about" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
     <header class="fixed top-0 left-0 right-0 z-50 bg-space/90 backdrop-blur border-b-4 border-neon-purple/40">
       <nav class="max-w-6xl mx-auto flex items-center justify-between gap-3 px-4 sm:px-6 py-4">
-        <a href="#hero" class="font-pixel text-[10px] sm:text-xs text-neon-cyan glow-cyan">AZ</a>
         <div class="desktop-nav font-pixel text-[8px]">
           <a href="#about" data-i18n="nav.about" class="nav-link">About</a>
           <a href="#education" data-i18n="nav.education" class="nav-link">Education</a>
@@ -103,7 +102,7 @@
           <a href="#plans" data-i18n="nav.plans" class="nav-link">Plans</a>
           <a href="#contact" data-i18n="nav.contact" class="nav-link">Contact</a>
         </div>
-        <div class="flex items-center gap-1" role="group" data-i18n-aria="a11y.language" aria-label="Language">
+        <div class="flex items-center gap-1 ml-auto" role="group" data-i18n-aria="a11y.language" aria-label="Language">
           <button type="button" class="lang-btn" data-lang="kk" lang="kk">KZ</button>
           <button type="button" class="lang-btn" data-lang="ru" lang="ru">RU</button>
           <button type="button" class="lang-btn" data-lang="en" lang="en">EN</button>
@@ -194,20 +193,47 @@
 
       <section id="skills" class="max-w-5xl mx-auto px-4 sm:px-6 py-20">
         <h2 class="section-title" data-i18n="skills.title">SKILLS &amp; COURSES</h2>
-        <div class="grid sm:grid-cols-3 gap-6 mt-10">
-          <div class="pixel-panel p-7 hover-glow-cyan">
-            <h3 class="font-pixel text-[10px] leading-relaxed text-white" data-i18n="skills.lang">LANGUAGES</h3>
-            <p class="text-base text-white/75 mt-4" >Python, Java, C++, SQL, TypeScript, JavaScript</p>
-          </div>
-          <div class="pixel-panel p-7 hover-glow-purple">
-            <h3 class="font-pixel text-[10px] leading-relaxed text-white" data-i18n="skills.ml">ML &amp; DATA</h3>
-            <p class="text-base text-white/75 mt-4" >NumPy, pandas, scikit-learn, PyTorch, Hugging Face, librosa, SHAP</p>
-          </div>
-          <div class="pixel-panel p-7 hover-glow-pink">
-            <h3 class="font-pixel text-[10px] leading-relaxed text-white" data-i18n="skills.web">WEB &amp; TOOLS</h3>
-            <p class="text-base text-white/75 mt-4" >React, FastAPI, Express, Supabase, SQLite, Docker, Git</p>
-          </div>
-        </div>
+        <h3 class="font-pixel text-[10px] leading-relaxed text-center text-white mt-10" data-i18n="skills.lang">LANGUAGES</h3>
+        <ul class="badges">
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">PY</span><span>Python</span></li>
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">C++</span><span>C++</span></li>
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">JV</span><span>Java</span></li>
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">DB</span><span>SQL</span></li>
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">TS</span><span>TypeScript</span></li>
+            <li class="badge badge-cyan"><span class="badge-icon" aria-hidden="true">JS</span><span>JavaScript</span></li>
+        </ul>
+        <h3 class="font-pixel text-[10px] leading-relaxed text-center text-white mt-10" data-i18n="skills.ml">ML &amp; DATA</h3>
+        <ul class="badges">
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">ML</span><span>Machine Learning</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">DL</span><span>Deep Learning</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">PT</span><span>PyTorch</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">HF</span><span>Hugging Face</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">SK</span><span>scikit-learn</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">NP</span><span>NumPy</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">PD</span><span>pandas</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">FE</span><span>Feature Engineering</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">FT</span><span>Fine-tuning</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">F1</span><span>Model Evaluation</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">XAI</span><span>SHAP</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">AU</span><span>Audio Processing</span></li>
+            <li class="badge badge-purple"><span class="badge-icon" aria-hidden="true">AI</span><span>LLM Integration</span></li>
+        </ul>
+        <h3 class="font-pixel text-[10px] leading-relaxed text-center text-white mt-10" data-i18n="skills.web">WEB &amp; TOOLS</h3>
+        <ul class="badges">
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">WEB</span><span>Web Development</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">RE</span><span>React</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">API</span><span>FastAPI</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">EX</span><span>Express</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">SB</span><span>Supabase</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">DC</span><span>Docker</span></li>
+            <li class="badge badge-pink"><span class="badge-icon" aria-hidden="true">GIT</span><span>Git</span></li>
+        </ul>
+        <h3 class="font-pixel text-[10px] leading-relaxed text-center text-white mt-10" data-i18n="skills.next">NEXT LEVEL: MY LEARNING GOALS</h3>
+        <ul class="badges">
+            <li class="badge badge-locked"><span class="badge-icon" aria-hidden="true">?</span><span>MLOps</span></li>
+            <li class="badge badge-locked"><span class="badge-icon" aria-hidden="true">?</span><span>Cloud</span></li>
+            <li class="badge badge-locked"><span class="badge-icon" aria-hidden="true">?</span><span>Kubernetes</span></li>
+        </ul>
         <h3 class="font-pixel text-[10px] leading-relaxed text-center text-neon-cyan mt-14" data-i18n="courses.title">COURSES</h3>
         <div class="grid sm:grid-cols-2 gap-6 mt-8">
           <div class="pixel-panel p-7 hover-glow-cyan">
