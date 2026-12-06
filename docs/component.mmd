@@ -1,0 +1,12 @@
+flowchart TB
+  B[Browser] --> H[index.html: structure]
+  H --> C[style.css: theme and layout]
+  H --> J[main.js]
+  J --> T[Translations: en, ru, kk]
+  J --> L[Language switch]
+  J --> M[Mobile menu]
+  J --> S[Starfield animation]
+  L --> LS[(localStorage: lang)]
+  L --> T
+  H --> TW[Tailwind CDN]
+  H --> GF[Google Fonts]

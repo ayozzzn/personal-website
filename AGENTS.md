@@ -8,7 +8,7 @@ Static personal website in Kazakh, Russian and English. No backend, no login.
 
 ## Conventions
 - Every visible text has a `data-i18n` key present in `en`, `ru` and `kk`.
-- Keep the neon space style.
+- Keep the retro space style (violet, pink, navy, pearl). No frameworks, no build step.
 - Publish only truthful information. No grades, GPA, phone, address or documents.
 
 ## Acceptance criteria

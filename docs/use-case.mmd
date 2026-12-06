@@ -1,0 +1,17 @@
+flowchart LR
+  V([Visitor])
+  O([Site owner])
+  subgraph Website
+    U1([Read profile and projects])
+    U2([Switch language KZ / RU / EN])
+    U3([Navigate sections])
+    U4([Open project links])
+    U5([Contact owner])
+    U6([Update content])
+  end
+  V --- U1
+  V --- U2
+  V --- U3
+  V --- U4
+  V --- U5
+  O --- U6
